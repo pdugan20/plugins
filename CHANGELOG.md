@@ -4,6 +4,15 @@ All notable changes to this marketplace are documented in this file.
 
 ## [Unreleased]
 
+## [3.6.1] - 2026-12-07
+
+### Changed
+
+- Updated ClaudeLint to 0.12.0. Since 0.9.0 it follows the current Claude Code schemas and
+  warns about removed settings keys, validates and formats AGENTS.md files, validates Claude
+  Approvals policy and classifier files, checks plugin `engines` ranges, flags prompt and agent
+  hooks on `PreSkillShellCommand`, and fixes `claudelint init`.
+
 ## [3.6.0] - 2026-11-01
 
 ### Changed
@@ -133,7 +142,8 @@ All notable changes to this marketplace are documented in this file.
 - Added Mintlify Docs 0.3.2 with direct Skills CLI installation and hardened release checks.
 - Added cross-runtime catalog validation, install smoke tests, spelling checks, workflow-security analysis, and scheduled link validation.
 
-[unreleased]: https://github.com/pdugan20/plugins/compare/v3.6.0...HEAD
+[unreleased]: https://github.com/pdugan20/plugins/compare/v3.6.1...HEAD
+[3.6.1]: https://github.com/pdugan20/plugins/compare/v3.6.0...v3.6.1
 [3.6.0]: https://github.com/pdugan20/plugins/compare/v3.5.0...v3.6.0
 [3.5.0]: https://github.com/pdugan20/plugins/compare/v3.4.2...v3.5.0
 [3.4.2]: https://github.com/pdugan20/plugins/compare/v3.4.1...v3.4.2
