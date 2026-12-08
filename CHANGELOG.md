@@ -13,6 +13,12 @@ All notable changes to this marketplace are documented in this file.
   Approvals policy and classifier files, checks plugin `engines` ranges, flags prompt and agent
   hooks on `PreSkillShellCommand`, and fixes `claudelint init`.
 
+### Fixed
+
+- Updated the development Claude Code CLI that validates the catalog and runs install tests to
+  2.1.332, which fixes a race in the Edit tool that allowed writes outside the workspace
+  ([GHSA-5xjx-9qx6-jcrv](https://github.com/advisories/GHSA-5xjx-9qx6-jcrv)).
+
 ## [3.6.0] - 2026-11-01
 
 ### Changed
