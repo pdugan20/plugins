@@ -11,6 +11,7 @@ Versioned plugins for Claude Code and Codex.
 ```text
 /plugin marketplace add pdugan20/plugins
 /plugin install patrick-skills@patrick-plugins
+/plugin install claudelint@patrick-plugins
 ```
 
 ## Codex
@@ -18,6 +19,7 @@ Versioned plugins for Claude Code and Codex.
 ```text
 codex plugin marketplace add pdugan20/plugins
 codex plugin add patrick-skills@patrick-plugins
+codex plugin add claudelint@patrick-plugins
 ```
 
 ## Plugins
@@ -25,9 +27,7 @@ codex plugin add patrick-skills@patrick-plugins
 | Plugin | What it provides |
 | --- | --- |
 | [Patrick Skills](https://github.com/pdugan20/skills/tree/v3.5.0) | Repository setup, private remote development, design exploration, design-system alignment and auditing, UI video analysis, mobile performance tuning, Apple system integration, feature validation and delivery, and Mintlify documentation |
-| [ClaudeLint](https://github.com/pdugan20/claudelint/tree/v0.12.0) | Claude Code project and plugin linting |
-
-ClaudeLint is currently available only in the Claude Code marketplace.
+| [ClaudeLint](https://github.com/pdugan20/claudelint/tree/v0.17.0) | Claude Code and Codex project and plugin linting. Its skills run the `claude-code-lint` npm package, which projects install separately |
 
 ## Migrating
 

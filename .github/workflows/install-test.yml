@@ -57,4 +57,5 @@ jobs:
           export PATH="$GITHUB_WORKSPACE/node_modules/.bin:$PATH"
           codex plugin marketplace add "$GITHUB_WORKSPACE"
           codex plugin add patrick-skills@patrick-plugins
+          codex plugin add claudelint@patrick-plugins
           codex plugin list
