@@ -4,6 +4,22 @@ All notable changes to this marketplace are documented in this file.
 
 ## [Unreleased]
 
+## [3.7.0] - 2026-12-18
+
+### Added
+
+- ClaudeLint is available in the Codex marketplace: `codex plugin add claudelint@patrick-plugins`.
+
+### Changed
+
+- Updated ClaudeLint to 0.17.0 for Claude Code and Codex. Since 0.12.0 it checks Codex projects when
+  `targets` includes `codex`: AGENTS.md files and Codex's instruction size limit, Codex hooks files and
+  inline hooks, MCP servers in `.codex/config.toml`, Codex and portable plugin manifests, and
+  `agents/openai.yaml`. It also checks scripts in a skill's `scripts/` folder, and its cache notices
+  added and referenced files. The skills `validate-cc-md`, `format-cc` and `optimize-cc-md` are renamed
+  `validate-instructions`, `format-agent-files` and `optimize-instructions`. The old names keep working
+  until a later release.
+
 ## [3.6.1] - 2026-12-07
 
 ### Changed

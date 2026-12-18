@@ -79,7 +79,7 @@ class ValidateRepositoryTests(unittest.TestCase):
         )
         self.assertEqual(
             validate_repository.EXPECTED_CODEX,
-            {"patrick-skills"},
+            {"claudelint", "patrick-skills"},
         )
 
     def test_marketplace_identity_is_explicit(self) -> None:

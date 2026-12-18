@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
 EXPECTED_CLAUDE = {"claudelint", "patrick-skills"}
-EXPECTED_CODEX = {"patrick-skills"}
+EXPECTED_CODEX = {"claudelint", "patrick-skills"}
 
 
 def load(path: Path) -> dict:
