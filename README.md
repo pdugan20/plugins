@@ -26,7 +26,7 @@ codex plugin add claudelint@patrick-plugins
 
 | Plugin | What it provides |
 | --- | --- |
-| [Patrick Skills](https://github.com/pdugan20/skills/tree/v3.5.0) | Repository setup, private remote development, design exploration, design-system alignment and auditing, UI video analysis, mobile performance tuning, Apple system integration, feature validation and delivery, and Mintlify documentation |
+| [Patrick Skills](https://github.com/pdugan20/skills/tree/v3.8.2) | Repository setup, private remote development, design exploration, design-system alignment and auditing, UI video analysis and screenshot comparison, mobile performance tuning, Apple system integration, feature validation and delivery, bug hunting, and Mintlify documentation |
 | [ClaudeLint](https://github.com/pdugan20/claudelint/tree/v0.17.0) | Claude Code and Codex project and plugin linting. Its skills run the `claude-code-lint` npm package, which projects install separately |
 
 ## Migrating
