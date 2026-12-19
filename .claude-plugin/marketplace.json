@@ -1,7 +1,7 @@
 {
   "name": "patrick-plugins",
   "description": "Pat Dugan's versioned plugins for design and development.",
-  "version": "3.8.0",
+  "version": "3.9.0",
   "owner": {
     "name": "Pat Dugan",
     "email": "dugan.pat@gmail.com"
@@ -16,10 +16,10 @@
       "source": {
         "source": "github",
         "repo": "pdugan20/claudelint",
-        "ref": "v0.17.0"
+        "ref": "v0.18.0"
       },
       "description": "A linter for Claude Code and Codex projects. Validates CLAUDE.md and AGENTS.md files, skills, settings, hooks, MCP servers, plugins, and more.",
-      "version": "0.17.0",
+      "version": "0.18.0",
       "author": {
         "name": "Pat Dugan"
       },
