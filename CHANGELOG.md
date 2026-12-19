@@ -4,6 +4,14 @@ All notable changes to this marketplace are documented in this file.
 
 ## [Unreleased]
 
+## [3.9.0] - 2026-12-19
+
+### Changed
+
+- Updated ClaudeLint to 0.18.0. It removes the skill names `validate-cc-md`, `format-cc` and
+  `optimize-cc-md`, which 0.17.0 kept for one release. Use `validate-instructions`, `format-agent-files`
+  and `optimize-instructions`.
+
 ## [3.8.0] - 2026-12-18
 
 ### Changed
