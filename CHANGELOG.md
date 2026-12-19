@@ -4,6 +4,16 @@ All notable changes to this marketplace are documented in this file.
 
 ## [Unreleased]
 
+## [3.8.0] - 2026-12-18
+
+### Changed
+
+- Updated Patrick Skills to 3.8.2 for Claude Code and Codex. It adds `compare-ui-pixels`, which compares
+  UI screenshots pixel by pixel, and `hunt-bug-classes`, which hunts a codebase for one kind of bug and
+  runs a repository's own scripts only when the repository is trusted or the session is sandboxed. Every
+  skill description now opens with when to use the skill and when not to, and installs no longer include
+  eval inputs or reference outputs.
+
 ## [3.7.0] - 2026-12-18
 
 ### Added

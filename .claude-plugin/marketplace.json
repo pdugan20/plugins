@@ -1,7 +1,7 @@
 {
   "name": "patrick-plugins",
   "description": "Pat Dugan's versioned plugins for design and development.",
-  "version": "3.7.0",
+  "version": "3.8.0",
   "owner": {
     "name": "Pat Dugan",
     "email": "dugan.pat@gmail.com"
@@ -41,10 +41,10 @@
       "source": {
         "source": "github",
         "repo": "pdugan20/skills",
-        "ref": "v3.5.0"
+        "ref": "v3.8.2"
       },
-      "description": "Portable skills for repository setup, private remote development, code-native design exploration, design-system alignment and auditing, UI video analysis, mobile performance tuning, Apple system integration, feature validation and delivery, and technical documentation.",
-      "version": "3.5.0",
+      "description": "Portable skills for repository setup, private remote development, code-native design exploration, design-system alignment and auditing, UI video analysis, mobile performance tuning, Apple system integration, feature validation and delivery, bug hunting, and technical documentation.",
+      "version": "3.8.2",
       "author": {
         "name": "Pat Dugan"
       },
@@ -61,7 +61,8 @@
         "mintlify",
         "video-analysis",
         "code-quality",
-        "skills"
+        "skills",
+        "bug-hunting"
       ],
       "category": "developer-tools"
     }
