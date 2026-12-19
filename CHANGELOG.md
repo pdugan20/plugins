@@ -4,6 +4,13 @@ All notable changes to this marketplace are documented in this file.
 
 ## [Unreleased]
 
+## [3.9.1] - 2026-12-19
+
+### Changed
+
+- Updated ClaudeLint to 0.18.1 for Claude Code and Codex. The validation skills now ask the agent
+  to check which instruction files the project targets and flag missing Codex coverage.
+
 ## [3.9.0] - 2026-12-19
 
 ### Changed
