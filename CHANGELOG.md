@@ -4,6 +4,15 @@ All notable changes to this marketplace are documented in this file.
 
 ## [Unreleased]
 
+## [3.10.0] - 2026-12-20
+
+### Changed
+
+- Updated ClaudeLint to 1.0.0 for Claude Code and Codex. Update the project's `claude-code-lint`
+  package separately. Remove `--fast` and `--stats` from scripts and check rule overrides before
+  upgrading. See the [v1 upgrade guide](https://claudelint.com/guide/upgrading-to-v1) for changes
+  to warning limits, exit codes and autofixes.
+
 ## [3.9.1] - 2026-12-19
 
 ### Changed
