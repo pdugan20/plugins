@@ -4,6 +4,15 @@ All notable changes to this marketplace are documented in this file.
 
 ## [Unreleased]
 
+## [3.10.1] - 2026-12-20
+
+### Changed
+
+- Updated ClaudeLint to [1.0.1](https://github.com/pdugan20/claudelint/releases/tag/v1.0.1)
+  for Claude Code and Codex. The formatting skill lists the files it checks and explains
+  how to preview changes. Update the project's `claude-code-lint` package separately for
+  the fixes to workspace selection, file counts and batch performance.
+
 ## [3.10.0] - 2026-12-20
 
 ### Changed
