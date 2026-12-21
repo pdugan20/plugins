@@ -16,9 +16,19 @@ concurrency:
 
 jobs:
   install:
-    name: Marketplace install smoke test
+    # .nvmrc pins the development Node version. The second lane keeps the
+    # oldest version in package.json engines covered.
+    name: Marketplace install smoke test${{ matrix.name-suffix }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - node-version: ""
+            name-suffix: ""
+          - node-version: "22.22.2"
+            name-suffix: " on Node 22.22.2"
     steps:
       - name: Check out repository
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
@@ -28,6 +38,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.1.0
         with:
+          node-version: ${{ matrix.node-version }}
           node-version-file: .nvmrc
           cache: npm
 
