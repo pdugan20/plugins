@@ -6,7 +6,7 @@
 - Update the migration instructions when a marketplace or plugin identifier changes.
 - Run `npm run verify` before publishing catalog changes.
 
-Do not publish tags or mutate plugin releases without explicit authorization.
+Merging a release change and publishing its tag need no separate approval. Follow [RELEASING.md](RELEASING.md), and publish only after every check passes.
 
 ## Code Review Rules
 
