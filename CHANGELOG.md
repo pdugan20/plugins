@@ -4,6 +4,15 @@ All notable changes to this marketplace are documented in this file.
 
 ## [Unreleased]
 
+## [3.11.0] - 2026-12-23
+
+### Changed
+
+- Updated ClaudeLint to [1.1.0](https://github.com/pdugan20/claudelint/releases/tag/v1.1.0)
+  for Claude Code and Codex. It can check that project skills name npm scripts and files that
+  exist, and it accepts current Claude Code permission and sandbox settings. Update the project's
+  `claude-code-lint` package separately to use the new rules.
+
 ## [3.10.1] - 2026-12-20
 
 ### Changed
