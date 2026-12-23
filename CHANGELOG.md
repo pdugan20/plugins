@@ -39,7 +39,7 @@ All notable changes to this marketplace are documented in this file.
   upgrading. See the [v1 upgrade guide](https://claudelint.com/guide/upgrading-to-v1) for changes
   to warning limits, exit codes and autofixes.
 
-## [3.9.0] - 2026-12-19
+## [3.9.1] - 2026-12-19
 
 ### Changed
 
