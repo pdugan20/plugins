@@ -23,6 +23,9 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Check project skills
+        uses: pdugan20/agent-tooling/actions/project-skills@09c4d17dbd7891d8b185cf72c78cfb3e408f3e56
+
       - name: Check spelling
         uses: crate-ci/typos@bee27e3a4fd1ea2111cf90ab89cd076c870fce14 # v1.48.0
 
