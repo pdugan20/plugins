@@ -4,6 +4,14 @@ All notable changes to this marketplace are documented in this file.
 
 ## [Unreleased]
 
+## [3.12.0] - 2026-12-23
+
+### Changed
+
+- Updated Patrick Skills to [3.9.1](https://github.com/pdugan20/skills/releases/tag/v3.9.1) for Claude Code
+  and Codex. `bootstrap-repository` suggests skills and plugins for a new repository, and
+  `code-native-ui-ideation` has agents check every option before sharing it.
+
 ## [3.11.0] - 2026-12-23
 
 ### Changed
