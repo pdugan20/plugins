@@ -21,10 +21,12 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
+          # The skill list check compares with the branch this merges into.
+          fetch-depth: 2
           persist-credentials: false
 
       - name: Check project skills
-        uses: pdugan20/agent-tooling/actions/project-skills@09c4d17dbd7891d8b185cf72c78cfb3e408f3e56
+        uses: pdugan20/agent-tooling/actions/project-skills@dcd7b1d0bc34eef483d9126badba5f7d83b5a2be
 
       - name: Check spelling
         uses: crate-ci/typos@bee27e3a4fd1ea2111cf90ab89cd076c870fce14 # v1.48.0
