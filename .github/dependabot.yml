@@ -9,7 +9,9 @@ updates:
       timezone: "America/New_York"
     cooldown:
       default-days: 7
-    open-pull-requests-limit: 5
+    # Renovate owns routine npm updates (renovate.json). Dependabot still opens
+    # npm security updates, which this limit doesn't affect.
+    open-pull-requests-limit: 0
     commit-message:
       prefix: "deps"
     labels:
