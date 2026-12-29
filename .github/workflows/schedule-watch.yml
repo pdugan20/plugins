@@ -42,7 +42,7 @@ jobs:
       issues: write
     steps:
       - name: Check scheduled workflows
-        uses: pdugan20/.github/actions/schedule-watch@28d9633619de37bbf1f9e3218b9b4e010958d57e # v1.2.0
+        uses: pdugan20/.github/actions/schedule-watch@ff04797f186112e7db80f277a44f327464bf0288 # v1.3.0
         with:
           assignees: pdugan20
           grace-hours: ${{ inputs.grace-hours || '26' }}
